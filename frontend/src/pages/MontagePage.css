@@ -1,0 +1,126 @@
+/* Montserrat, Raleway, Fira Sans font */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+/* CSS du left sidebar */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  /* background-color: red; */
+  /* padding: 128px 12px; */
+  padding-top: 128px;
+  width: 98px;
+
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+
+  z-index: 90;
+  box-shadow: 4px 0 10px rgba(0, 0, 0, 0.2);
+}
+
+.edit {
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  margin-bottom: 24px;
+  cursor: pointer;
+}
+
+.edit-icon {
+  width: 24px;
+}
+
+.edit-name {
+  font-family: "Raleway", sans-serif;
+  font-weight: 500;
+  font-size: 12px;
+}
+
+/* CSS du montage */
+.montage-body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+.montage-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+}
+
+.video {
+  width: 800px;
+  margin-bottom: 24px;
+}
+
+/* CSS de l'audio controls */
+.audio-controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 200px;
+  height: 40px;
+  padding: 4px 64px;
+  margin-bottom: 24px;
+  background-color: #EFEFEF;
+}
+
+.control-icon {
+  width: 24px;
+  cursor: pointer;
+}
+
+.pause {
+  border-radius: 8px;
+  background-color: rgb(200, 192, 192);
+  padding: 10px;
+  border-radius: 64px;
+}
+
+/* CSS du timeline */
+.timeline {
+  width: 1000px;
+  height: 72px;
+  background-color: #EFEFEF;
+
+  position: relative;
+}
+
+.play-mark {
+  position: absolute;
+  margin-left: 20px;
+}
+
+.playzone {
+  width: 24px;
+  margin-top: -24px;
+  margin-left: 3.5px;
+  position: absolute;
+}
+
+.line {
+  width: 3px;
+  height: 72px;
+  margin-left: 14px;
+  margin-top: -4px;
+  position: absolute;
+}
+
+.time {
+  display: flex;
+  justify-content: space-between;
+  padding-left: 92px;
+  padding-right: 92px;
+  margin-top: 8px;
+  height: 92px;
+}
+
+.time-ms {
+  font-family: "Fira Sans", sans-serif;
+  font-size: 12px;
+  font-weight: 400;
+}

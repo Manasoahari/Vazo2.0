@@ -1,0 +1,57 @@
+/* Montserrat, Raleway, Fira Sans, Inter font */
+@import url('https://fonts.googleapis.com/css2?family=Fira+Sans:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+.music-cover {
+  display: flex;
+  flex-direction: column;
+  width: 83%;
+  margin-bottom: 0px;
+  margin-left: 30vh;
+  padding-left: 2vh;
+  overflow-x: scroll;
+  
+  scrollbar-width: none;
+
+  -ms-overflow-style: none; 
+}
+
+.album {
+  font-family: "Raleway", sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.liste-cover {
+  display: flex;
+  flex-direction: row;
+  height: 35vh;
+  width: 83vw;
+  align-items: center;
+  overflow-x: scroll;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.liste-cover .cover {
+  width: 190px;
+  height: 210px;
+  margin-left: 15px;
+  margin-right: 50px;
+  border-radius: 8px;
+  box-shadow: 4px 4px 12px rgba(0, 0, 0, 0.3);
+}
+.liste-cover .album-title {
+  font-family: "Montserrat", sans-serif;
+  font-weight: bold;
+  font-size: 1rem;
+  color: #34072fdf;
+} 
+.playlist-wrapper.hidden {
+  display: none;
+}
+
+.playlist-wrapper.visible {
+  display: block;
+  animation: fadeIn 0.3s ease-in-out;
+  margin-left: -32vh;
+}
